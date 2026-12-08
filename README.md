@@ -142,6 +142,10 @@ TranslatableTabs::configureUsing(function (TranslatableTabs $component) {
 });
 ```
 
+- `addDirectionByLocale()`: makes fields right-to-left for locales starting with `ar`, and left-to-right for the rest.
+- `addEmptyBadgeWhenAllFieldsAreEmpty($emptyLabel)`: shows a warning badge with `$emptyLabel` on a locale tab when all of its fields are empty.
+- `addSetActiveTabThatHasValue()`: when the form opens, selects the first locale tab that has a value instead of always the first tab. If all tabs are empty, the first tab is selected.
+
 
 ## Changelog
 
