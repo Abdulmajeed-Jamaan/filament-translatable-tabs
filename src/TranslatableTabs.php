@@ -112,7 +112,7 @@ class TranslatableTabs extends Tabs
     public function getChildComponents(): array
     {
         /**
-         * @var array<Field> $components
+         * @var array $components
          */
         $components = parent::getChildComponents();
 
